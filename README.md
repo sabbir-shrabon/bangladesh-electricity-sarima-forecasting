@@ -7,7 +7,7 @@ PGCB data, using SARIMA time-series models with weekly seasonality.
 
 ## Data
 
-- Source: PGCB hourly generation/demand data (`PGCB_date_power_demand.xlsx`, not included in this repo)
+- Source: PGCB hourly generation/demand data ([`PGCB_date_power_demand.xlsx`](PGCB_date_power_demand.xlsx), included in this repo)
 - Coverage: 19 Apr 2015 – 17 Jun 2025
 - Size: 92,650 hourly records × 15 columns (generation, demand, load shedding,
   fuel mix, and imports from India/Nepal)
@@ -53,8 +53,9 @@ pip install -r requirements.txt
 jupyter notebook sarima.ipynb
 ```
 
-Place `PGCB_date_power_demand.xlsx` next to the notebook (or update the file
-path in the data-loading cell — it currently points to a Google Colab path).
+The dataset `PGCB_date_power_demand.xlsx` is included in this repo, next to
+the notebook; update the file path in the data-loading cell to point to it
+(it currently points to a Google Colab path).
 
 ## Next steps
 
